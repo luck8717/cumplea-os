@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JessyOS v2.0 · Feliz cumple, Jessy</title>
+  <meta name="theme-color" content="#2a1f4d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🌷%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     SPRITES (iconos pixel + tulipán). No tocar.
+     ============================================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+  <!-- Carta.txt -->
+  <symbol id="ic-carta" viewBox="0 0 16 16">
+    <rect x="2" y="1" width="12" height="14" fill="#3a2c63"/>
+    <rect x="3" y="2" width="10" height="12" fill="#fffdf7"/>
+    <rect x="10" y="2" width="3" height="3" fill="#d9c9ff"/>
+    <rect x="4" y="5" width="6" height="1" fill="#ff9cc8"/>
+    <rect x="4" y="7" width="8" height="1" fill="#ff9cc8"/>
+    <rect x="4" y="9" width="5" height="1" fill="#a98ff0"/>
+    <rect x="4" y="11" width="2" height="1" fill="#ff5fa8"/><rect x="7" y="11" width="2" height="1" fill="#ff5fa8"/>
+    <rect x="4" y="12" width="5" height="1" fill="#ff5fa8"/><rect x="5" y="13" width="3" height="1" fill="#ff5fa8"/>
+  </symbol>
+  <!-- Fotos_Jessy -->
+  <symbol id="ic-fotos" viewBox="0 0 16 16">
+    <rect x="1" y="3" width="6" height="2" fill="#3a2c63"/>
+    <rect x="1" y="4" width="14" height="10" fill="#3a2c63"/>
+    <rect x="4" y="1" width="9" height="9" fill="#3a2c63"/>
+    <rect x="5" y="2" width="7" height="7" fill="#8ec5ff"/>
+    <rect x="9" y="3" width="2" height="2" fill="#fff0a6"/>
+    <rect x="5" y="7" width="7" height="2" fill="#bff0da"/>
+    <rect x="1" y="7" width="14" height="7" fill="#3a2c63"/>
+    <rect x="2" y="8" width="12" height="5" fill="#fff0a6"/>
+  </symbol>
+  <!-- Bruno.exe -->
+  <symbol id="ic-bruno" viewBox="0 0 16 16">
+    <rect x="2" y="2" width="3" height="4" fill="#3a2c63"/><rect x="11" y="2" width="3" height="4" fill="#3a2c63"/>
+    <rect x="2" y="4" width="12" height="9" fill="#3a2c63"/>
+    <rect x="3" y="5" width="10" height="7" fill="#e3b07c"/>
+    <rect x="3" y="3" width="1" height="2" fill="#ff9cc8"/><rect x="12" y="3" width="1" height="2" fill="#ff9cc8"/>
+    <rect x="7" y="5" width="2" height="1" fill="#8a5a35"/><rect x="4" y="6" width="1" height="1" fill="#8a5a35"/><rect x="11" y="6" width="1" height="1" fill="#8a5a35"/>
+    <rect x="5" y="7" width="2" height="2" fill="#3a2c63"/><rect x="9" y="7" width="2" height="2" fill="#3a2c63"/>
+    <rect x="5" y="7" width="1" height="1" fill="#fff"/><rect x="9" y="7" width="1" height="1" fill="#fff"/>
+    <rect x="7" y="9" width="2" height="1" fill="#ff7fb5"/>
+    <rect x="6" y="10" width="1" height="1" fill="#3a2c63"/><rect x="9" y="10" width="1" height="1" fill="#3a2c63"/><rect x="7" y="11" width="2" height="1" fill="#3a2c63"/>
+    <rect x="0" y="8" width="2" height="1" fill="#3a2c63"/><rect x="14" y="8" width="2" height="1" fill="#3a2c63"/>
+  </symbol>
+  <!-- Pastel.app -->
+  <symbol id="ic-pastel" viewBox="0 0 16 16">
+    <rect x="7" y="0" width="2" height="2" fill="#ff9a3d"/>
+    <rect x="7" y="2" width="2" height="3" fill="#8ee3c0"/>
+    <rect x="4" y="5" width="8" height="5" fill="#3a2c63"/>
+    <rect x="5" y="6" width="6" height="3" fill="#d9c9ff"/>
+    <rect x="2" y="9" width="12" height="6" fill="#3a2c63"/>
+    <rect x="3" y="10" width="10" height="4" fill="#ff9cc8"/>
+    <rect x="3" y="10" width="10" height="1" fill="#fffaf5"/>
+    <rect x="5" y="12" width="1" height="1" fill="#fff0a6"/><rect x="9" y="12" width="1" height="1" fill="#bff0da"/><rect x="11" y="11" width="1" height="1" fill="#fff0a6"/>
+  </symbol>
+  <!-- Tulipán (colores por --t1 / --t2) -->
+  <symbol id="tulip" viewBox="0 0 32 48" shape-rendering="geometricPrecision">
+    <g stroke="#3a2c63" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M14 26h4v21h-4z" fill="#6fd49a"/>
+      <path d="M16 46C8 46 4 38 5 30c6 3 10 9 11 16z" fill="#6fd49a"/>
+      <path d="M16 46c8 0 12-8 11-16-6 3-10 9-11 16z" fill="#58c486"/>
+      <path d="M7 7l5 6 4-9 4 9 5-6c2 10-1 20-9 22C8 27 5 17 7 7z" style="fill:var(--t1,#ff8fc0)"/>
+      <path d="M12 13l4-9 4 9c0 7-2 13-4 16-2-3-4-9-4-16z" style="fill:var(--t2,#ffc7e0)"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ============================================================
+     1) BOOT / LOGIN
+     ============================================================ -->
+<main class="boot" id="boot" aria-labelledby="boot-title">
+  <div class="boot__inner">
+    <svg class="boot__logo" viewBox="0 0 32 48" aria-hidden="true"><use href="#tulip" style="--t1:#ff9cc8;--t2:#ffd6ea"/></svg>
+    <h1 class="boot__title" id="boot-title">Iniciando JessyOS v2.0...</h1>
+    <div class="boot__bar" id="boot-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Cargando"></div>
+    <ul class="boot__log" id="boot-log" aria-live="polite"></ul>
+    <button class="boot__go" id="btn-entrar" type="button" hidden>Entrar / Abrir Regalo ✨</button>
+  </div>
+</main>
+
+<!-- ============================================================
+     2) ESCRITORIO
+     ============================================================ -->
+<div class="desktop" id="desktop" aria-hidden="true">
+  <div class="desktop__sky"></div>
+
+  <aside class="player" id="player" aria-label="Reproductor de música">
+    <button class="player__play" id="p-play" type="button" aria-label="Reproducir"></button>
+    <div class="player__lcd">
+      <div class="marquee" aria-live="off"><span id="p-title">♪ Bôa — Duvet (Instrumental) ♪ para ti, Jessy ♪</span></div>
+      <div class="eq" id="eq" aria-hidden="true"></div>
+    </div>
+    <input class="player__seek" id="p-seek" type="range" min="0" max="1000" value="0" aria-label="Progreso de la canción">
+    <label class="player__vol"><span aria-hidden="true">🔊</span><input id="p-vol" type="range" min="0" max="1" step="0.05" value="0.6" aria-label="Volumen"></label>
+  </aside>
+
+  <h1 class="hello">Feliz cumple, Jessy</h1>
+
+  <nav class="icons" aria-label="Aplicaciones">
+    <button class="icon" type="button" data-open="carta">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-carta"/></svg><span>Carta.txt</span>
+    </button>
+    <button class="icon" type="button" data-open="fotos">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-fotos"/></svg><span>Fotos_Jessy</span>
+    </button>
+    <button class="icon" type="button" data-open="bruno">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-bruno"/></svg><span>Bruno.exe</span>
+    </button>
+    <button class="icon" type="button" data-open="pastel">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-pastel"/></svg><span>Pastel.app</span>
+    </button>
+  </nav>
+
+  <div class="meadow" id="meadow" aria-hidden="true"></div>
+</div>
+
+<!-- ============================================================
+     3) VENTANAS  (escritorio: flotantes · celular: hoja inferior)
+     ============================================================ -->
+<div class="windows" id="windows">
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- ─────────── Carta.txt ─────────── -->
+  <section class="win win--tall" id="win-carta" data-app="carta" style="--w:540px;--h:470px" role="dialog" aria-label="Carta.txt" tabindex="-1" hidden>
+    <header class="win__bar">
+      <svg class="win__ico" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-carta"/></svg>
+      <h2 class="win__title">Carta.txt — Bloc de notas</h2>
+      <div class="win__btns">
+        <button class="wbtn wbtn--min" type="button" aria-label="Minimizar">_</button>
+        <button class="wbtn wbtn--close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+    </header>
+    <div class="win__body note">
+      <div class="note__tools">
+        <button class="tbtn" type="button" id="carta-replay">✍️ Volver a escribir</button>
+        <button class="tbtn" type="button" id="carta-skip">Mostrar todo</button>
+      </div>
+      <div class="note__paper" id="carta-paper" tabindex="0" aria-label="Contenido de la carta">
+        <div class="note__text"><span id="carta-text"></span><span class="caret" id="carta-caret" aria-hidden="true"></span></div>
+      </div>
+      <div class="note__status"><span id="note-pos">Ln 1, Col 1</span><span>100%</span><span>UTF-8</span></div>
+    </div>
+  </section>
+
+  <!-- ─────────── Fotos_Jessy ─────────── -->
+  <section class="win win--tall" id="win-fotos" data-app="fotos" style="--w:640px;--h:500px" role="dialog" aria-label="Fotos_Jessy" tabindex="-1" hidden>
+    <header class="win__bar">
+      <svg class="win__ico" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-fotos"/></svg>
+      <h2 class="win__title">Fotos_Jessy</h2>
+      <div class="win__btns">
+        <button class="wbtn wbtn--min" type="button" aria-label="Minimizar">_</button>
+        <button class="wbtn wbtn--close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+    </header>
+    <div class="win__body explorer">
+      <div class="explorer__bar"><span class="explorer__addr">C:\Jessy\Fotos_Jessy</span><span id="fotos-count">10 objetos</span></div>
+      <ul class="thumbs" id="thumbs"></ul>
+
+      <div class="viewer" id="viewer" hidden>
+        <div class="viewer__top">
+          <button class="tbtn" type="button" id="v-back">← Galería</button>
+          <span id="v-count" aria-live="polite">1 / 10</span>
+        </div>
+        <div class="viewer__stage" id="v-stage">
+          <img id="v-img" alt="" draggable="false">
+          <button class="vnav vnav--prev" type="button" id="v-prev" aria-label="Foto anterior">◀</button>
+          <button class="vnav vnav--next" type="button" id="v-next" aria-label="Foto siguiente">▶</button>
+        </div>
+        <div class="viewer__dots" id="v-dots" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Bruno.exe ─────────── -->
+  <section class="win" id="win-bruno" data-app="bruno" style="--w:310px;--h:500px" role="dialog" aria-label="Bruno.exe" tabindex="-1" hidden>
+    <header class="win__bar">
+      <svg class="win__ico" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-bruno"/></svg>
+      <h2 class="win__title">Bruno.exe</h2>
+      <div class="win__btns">
+        <button class="wbtn wbtn--min" type="button" aria-label="Minimizar">_</button>
+        <button class="wbtn wbtn--close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+    </header>
+    <div class="win__body bruno">
+      <p class="bubble" id="bruno-bubble" aria-live="polite">zzz… 💤</p>
+      <button class="bruno__frame" id="bruno-frame" type="button" aria-label="Tocar a Bruno">
+        <img class="bruno__img is-on" id="bruno-sleep" src="imagenes/brunodurmiedno.jpeg" alt="Bruno durmiendo hecho bolita" draggable="false">
+        <img class="bruno__img" id="bruno-awake" src="imagenes/bruno.png" alt="Bruno despierto mirando a la cámara" draggable="false">
+        <span class="hearts" id="bruno-hearts" aria-hidden="true"></span>
+      </button>
+      <div class="bruno__ui">
+        <button class="btn" id="bruno-btn" type="button">Despertar ☀️</button>
+        <span class="meter">Ronroneos: <b id="purrs">0</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Pastel.app ─────────── -->
+  <section class="win" id="win-pastel" data-app="pastel" style="--w:420px;--h:560px" role="dialog" aria-label="Pastel.app" tabindex="-1" hidden>
+    <header class="win__bar">
+      <svg class="win__ico" viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-pastel"/></svg>
+      <h2 class="win__title">Pastel.app</h2>
+      <div class="win__btns">
+        <button class="wbtn wbtn--min" type="button" aria-label="Minimizar">_</button>
+        <button class="wbtn wbtn--close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+    </header>
+    <div class="win__body cake">
+      <p class="cake__hint" id="cake-hint" aria-live="polite">Toca las velas para apagarlas y pide un deseo ✨</p>
+
+      <svg class="cake__svg" id="cake-svg" viewBox="0 0 240 224" role="group" aria-label="Pastel con cinco velas" shape-rendering="crispEdges">
+        <!-- sombra + plato -->
+        <rect x="16" y="208" width="208" height="8" fill="#3a2c63" opacity=".22"/>
+        <rect x="8" y="192" width="224" height="14" fill="#efe6ff" stroke="#3a2c63" stroke-width="4"/>
+
+        <!-- piso de abajo -->
+        <rect x="24" y="128" width="192" height="64" fill="#ff9cc8" stroke="#3a2c63" stroke-width="4"/>
+        <rect x="40" y="170" width="8" height="4" fill="#fff0a6"/><rect x="76" y="176" width="8" height="4" fill="#bff0da"/>
+        <rect x="150" y="172" width="8" height="4" fill="#fff0a6"/><rect x="190" y="166" width="8" height="4" fill="#bff0da"/>
+        <rect x="124" y="180" width="8" height="4" fill="#ffffff"/><rect x="60" y="158" width="8" height="4" fill="#ffffff"/>
+        <use href="#tulip" x="62" y="146" width="28" height="42" style="--t1:#fff0a6;--t2:#fffbe0"/>
+        <use href="#tulip" x="106" y="144" width="28" height="42" style="--t1:#d9c9ff;--t2:#efe8ff"/>
+        <use href="#tulip" x="150" y="146" width="28" height="42" style="--t1:#ffffff;--t2:#ffe8f3"/>
+        <path d="M24 128H216V146H200V160H184V146H152V154H136V146H104V164H88V146H56V156H40V146H24Z" fill="#fffaf5" stroke="#3a2c63" stroke-width="4" stroke-linejoin="miter"/>
+
+        <!-- piso de arriba -->
+        <rect x="56" y="72" width="128" height="56" fill="#d9c9ff" stroke="#3a2c63" stroke-width="4"/>
+        <rect x="76" y="108" width="8" height="4" fill="#ff9cc8"/><rect x="118" y="112" width="8" height="4" fill="#fff0a6"/><rect x="156" y="106" width="8" height="4" fill="#ffffff"/>
+        <path d="M56 72H184V90H170V104H154V90H124V98H108V90H88V106H72V90H56Z" fill="#fffaf5" stroke="#3a2c63" stroke-width="4" stroke-linejoin="miter"/>
+
+        <!-- brillitos -->
+        <g class="spark" fill="#fff0a6" stroke="#3a2c63" stroke-width="2">
+          <path d="M26 60h6v-6h6v6h6v6h-6v6h-6v-6h-6z"/>
+        </g>
+        <g class="spark spark--b" fill="#bff0da" stroke="#3a2c63" stroke-width="2">
+          <path d="M206 44h4v-4h4v4h4v4h-4v4h-4v-4h-4z"/>
+        </g>
+
+        <!-- velas (se llenan con JS) -->
+        <g id="candles"></g>
+      </svg>
+
+      <div class="cake__foot">
+        <span class="meter">Velas encendidas: <b id="candles-left">5</b></span>
+        <button class="btn" id="cake-reset" type="button" hidden>Prender de nuevo 🕯️</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     4) BARRA DE TAREAS + MENÚ INICIO
+     ============================================================ -->
+<footer class="taskbar" id="taskbar" aria-hidden="true">
+  <button class="start" id="start-btn" type="button" aria-expanded="false" aria-controls="start-menu">
+    <svg viewBox="0 0 32 48" aria-hidden="true"><use href="#tulip" style="--t1:#ff9cc8;--t2:#ffd6ea"/></svg>
+    <span>Inicio</span>
+  </button>
+  <div class="tasks" id="tasks"></div>
+  <div class="tray"><span id="clock">00:00</span></div>
+</footer>
+
+<nav class="startmenu" id="start-menu" aria-label="Menú Inicio" hidden>
+  <div class="startmenu__side"><span>JessyOS</span></div>
+  <ul>
+    <li><button type="button" data-open="carta"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-carta"/></svg>Carta.txt</button></li>
+    <li><button type="button" data-open="fotos"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-fotos"/></svg>Fotos_Jessy</button></li>
+    <li><button type="button" data-open="bruno"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-bruno"/></svg>Bruno.exe</button></li>
+    <li><button type="button" data-open="pastel"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#ic-pastel"/></svg>Pastel.app</button></li>
+    <li class="startmenu__sep" role="separator"></li>
+    <li><button type="button" id="start-reboot">🔄 Reiniciar JessyOS</button></li>
+  </ul>
+</nav>
+
+<!-- ============================================================
+     MÚSICA DE FONDO  →  muisca/Bôa - Duvet (Clean Instrumental) [QmnFNmv6bv4].m4a
+     (la ruta exacta está en script.js, constante MUSIC_FILE)
+     ============================================================ -->
+<audio id="musica" loop preload="auto"></audio>
+
+<!-- ============================================================
+     ✍️  DEDICATORIA — PEGA AQUÍ EL TEXTO DE  palabras.txt  ✍️
+     ──────────────────────────────────────────────────────────
+     Todo lo que escribas entre las dos etiquetas <script> aparecerá
+     en la ventana "Carta.txt" con efecto de escritura.
+     • Respeta los saltos de línea y los emojis.
+     • No escribas la palabra  </script>  dentro del texto.
+     ============================================================ -->
+<script type="text/plain" id="dedicatoria">
+HOLA LINDA
+¡FELIZ CUMPLEAÑOS! 🎂
+
+Quiero que sepas que eres muy importante para mí, hoy que cumples años te deseo lo mejor. Yo no seré tu "Mejor amistad", pero siempre estaré para ti y quiero que sepas que te quiero mucho. Eres una persona grandiosa y hermosa por dentro y por fuera, eres también bella y muy graciosa🥺
+
+¡Feliz cumpleaños jessy 🥰!
+
+
+
+Que la vida te sorprenda de la mejor manera posible en este año nuevo de vida.
+
+Que la salud te acompañe cada segundo, y que aquello que tú consideres especial nunca te falte....
+
+Y recuerda: un cumpleaños es un regalo de vida, un presente para ti, un momento para celebrar y un día para ser feliz...
+</script>
+<!-- ============== FIN DE LA DEDICATORIA ============== -->
+
+<noscript><p style="position:fixed;inset:auto 16px 16px;padding:12px;background:#fffaf5;color:#3a2c63;border:3px solid #3a2c63">Activa JavaScript para abrir tu regalo, Jessy 💜</p></noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
